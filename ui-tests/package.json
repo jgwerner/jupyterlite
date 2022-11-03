@@ -6,10 +6,10 @@
   "license": "BSD-3-Clause",
   "description": "JupyterLite UI Tests",
   "scripts": {
-    "build": "jupyter lite build",
+    "build": "node init && jupyter lite build",
     "deduplicate": "yarn-deduplicate -s fewer --fail",
-    "start": "cd ui-tests-app && python -m http.server -b 127.0.0.1",
-    "start:detached": "yarn run start&",
+    "start": "node init && cd ui-tests-app && python -m http.server -b 127.0.0.1",
+    "start:detached": "node init && yarn run start&",
     "test": "playwright test",
     "test:debug": "PWDEBUG=1 playwright test",
     "test:report": "http-server ./playwright-report -a localhost -o",

@@ -32,10 +32,10 @@
     "pypi/*.{json,whl}"
   ],
   "scripts": {
-    "build": "yarn run build:lib",
-    "build:lib": "tsc -b",
-    "build:python": "python -m pip install build && cd py && python -m build -w",
-    "build:test": "tsc --build tsconfig.test.json",
+    "build": "node init && yarn run build:lib",
+    "build:lib": "node init && tsc -b",
+    "build:python": "node init && python -m pip install build && cd py && python -m build -w",
+    "build:test": "node init && tsc --build tsconfig.test.json",
     "clean": "yarn run clean:lib && yarn run clean:python",
     "clean:lib": "rimraf lib && rimraf tsconfig.tsbuildinfo",
     "clean:python": "rimraf py/**/dist",
