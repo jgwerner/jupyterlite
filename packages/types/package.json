@@ -27,7 +27,7 @@
     "lib/*.js"
   ],
   "scripts": {
-    "build": "tsc -b",
+    "build": "node init && tsc -b",
     "clean": "rimraf lib && rimraf tsconfig.tsbuildinfo",
     "docs": "typedoc src",
     "prepublishOnly": "npm run build",

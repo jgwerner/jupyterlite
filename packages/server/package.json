@@ -30,8 +30,8 @@
     "style/index.js"
   ],
   "scripts": {
-    "build": "tsc -b",
-    "build:test": "echo TODO",
+    "build": "node init && tsc -b",
+    "build:test": "node init && echo TODO",
     "clean": "rimraf lib && rimraf tsconfig.tsbuildinfo",
     "docs": "typedoc src",
     "prepublishOnly": "npm run build",
